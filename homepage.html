@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Shopping Categories</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background-image: url('IMG_20251115_150208_994.jpg'); /* CHANGE THIS */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: white;
+      text-align: center;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.5); /* dark filter so text is visible */
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      margin-top: 20px;
+    }
+
+    /* Grid style */
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    /* Category box */
+    .category-box {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      text-decoration: none;
+      color: black;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+      transition: 0.3s;
+    }
+
+    .category-box:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    /* Category image */
+    .category-box img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .cat-title {
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="overlay">
+  <h1>Shop by Category</h1>
+  <p>Select a category to start shopping</p>
+
+  <div class="categories">
+
+    <a href="electronics.html" class="category-box">
+      <img src="IMG_20251115_150617_231.jpg" alt="Electronics"> <!-- CHANGE IMAGE -->
+      <div class="cat-title">Electronics</div>
+    </a>
+
+    <a href="fashion.html" class="category-box">
+      <img src="IMG_20251115_151142_851.jpg" alt="Fashion">
+      <div class="cat-title">Fashion</div>
+    </a>
+
+    <a href="groceries.html" class="category-box">
+      <img src="groceries.jpg" alt="Groceries">
+      <div class="cat-title">Groceries</div>
+    </a>
+
+    <a href="phones.html" class="category-box">
+      <img src="phones.jpg" alt="Phones">
+      <div class="cat-title">Phones & Accessories</div>
+    </a>
+
+    <a href="beauty.html" class="category-box">
+      <img src="beauty.jpg" alt="Beauty">
+      <div class="cat-title">Beauty & Personal Care</div>
+    </a>
+
+    <a href="home.html" class="category-box">
+      <img src="home.jpg" alt="Home">
+      <div class="cat-title">Home & Kitchen</div>
+    </a>
+
+  </div>
+</div>
+
+</body>
+</html>

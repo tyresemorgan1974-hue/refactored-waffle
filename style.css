@@ -1,0 +1,15 @@
+.background
+ {
+position: relative; background-image:url('Screenshot_20251115-114304.jpg');
+background-size:cover;
+background-position: center;
+background-repeat: no-repeat;
+height: 100vh;
+display:flex;
+justify-content:center;
+align-items: center;
+text-align: center;
+color: black;
+text-shadow: 2px 2px 4px black;
+font-size:2em;
+}
